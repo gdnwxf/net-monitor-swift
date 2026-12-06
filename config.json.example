@@ -1,0 +1,29 @@
+{
+  "interval_seconds": 3,
+  "timeout_seconds": 5,
+  "cycle_seconds": 2,
+  "history_hours": 2,
+  "good_ms": 150,
+  "warn_ms": 400,
+  "verify_tls": true,
+  "trust_env": true,
+  "always_on_top": true,
+  "opacity": 0.94,
+  "mihomo_socket": "",
+  "mihomo_api": "",
+  "mihomo_secret": "",
+  "targets": [
+    {
+      "name": "内网",
+      "url": "https://xxx.com"
+    },
+    {
+      "name": "外网",
+      "url": "https://www.xxx.com/"
+    },
+    {
+      "name": "跳板机",
+      "url": "https://xxx.com/login"
+    }
+  ]
+}

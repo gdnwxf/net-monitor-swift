@@ -1,0 +1,9 @@
+.build/
+build/
+dist/
+config.json
+history.db*
+.smoke/
+*.icns
+.DS_Store
+.swiftpm/

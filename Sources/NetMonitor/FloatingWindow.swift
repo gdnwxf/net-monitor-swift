@@ -145,7 +145,7 @@ final class TargetRowView: NSView {
 }
 
 final class FloatingWindow: NSPanel {
-    static let expandedWidth: CGFloat = 280
+    static let expandedWidth: CGFloat = 230
     static let compactWidth: CGFloat = 224
 
     var onHide: (() -> Void)?

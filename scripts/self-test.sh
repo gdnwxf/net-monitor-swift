@@ -183,7 +183,7 @@ if [ -x "$app/Contents/MacOS/NetMonitor" ]; then
     window_out=$(swift scripts/window-probe.swift 2>&1)
     printf '%s\n' "$window_out" | sed 's/^/    /'
     expect_contains "主进程可见窗口" "$window_out" 'window owner='
-    expect_contains "窗口宽度 280（展开态）" "$window_out" 'width=280'
+    expect_contains "窗口宽度 230（展开态，与 FloatingWindow.expandedWidth 一致）" "$window_out" 'width=230'
     expect_contains "窗口在置顶层级" "$window_out" 'layer=3'
     expect_contains "包内 --version 为 VERSION" "$("$app/Contents/MacOS/NetMonitor" --version 2>&1)" "$version"
     kill "$app_pid" 2>/dev/null
